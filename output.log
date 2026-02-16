@@ -1,0 +1,14 @@
+client/src/components/dashboard/parent-dashboard.tsx(126,53): error TS7006: Parameter 'test' implicitly has an 'any' type.
+client/src/components/dashboard/parent-dashboard.tsx(126,59): error TS7006: Parameter 'i' implicitly has an 'any' type.
+client/src/hooks/use-auth.tsx(5,3): error TS2305: Module '"@tanstack/react-query"' has no exported member 'UseMutationResult'.
+client/src/hooks/use-auth.tsx(40,17): error TS7006: Parameter 'user' implicitly has an 'any' type.
+client/src/hooks/use-auth.tsx(61,17): error TS7006: Parameter 'user' implicitly has an 'any' type.
+client/src/lib/queryClient.ts(1,10): error TS2724: '"@tanstack/react-query"' has no exported member named 'QueryClient'. Did you mean 'useQueryClient'?
+client/src/lib/queryClient.ts(1,23): error TS2305: Module '"@tanstack/react-query"' has no exported member 'QueryFunction'.
+client/src/lib/queryClient.ts(31,12): error TS7031: Binding element 'queryKey' implicitly has an 'any' type.
+client/src/pages/announcements-page.tsx(77,17): error TS7006: Parameter 'announcement' implicitly has an 'any' type.
+client/src/pages/announcements-page.tsx(86,17): error TS7006: Parameter 'announcement' implicitly has an 'any' type.
+client/src/pages/announcements-page.tsx(90,16): error TS7006: Parameter 'a' implicitly has an 'any' type.
+client/src/pages/announcements-page.tsx(90,19): error TS7006: Parameter 'b' implicitly has an 'any' type.
+client/src/pages/announcements-page.tsx(188,42): error TS7006: Parameter 'announcement' implicitly has an 'any' type.
+client/src/pages/assignments-page.tsx(388,23): error TS2322: Type 'unknown' is not assignable to type '{ title: string; id: number; description: string; teacherId: number; dueDate: Date; createdAt: Date; status: string | null; classId: string | null; }[]'.
